@@ -10,7 +10,7 @@ npm install, local database creation
 To run littleJon locally follow these steps in your terminal:
 
 ```shell
-git clone https://github.com/Kbart2401/so-fresh-so-green-app
+https://github.com/Maximos-S/solo_project_redux_react
 cd /
 npm install
 npm start
